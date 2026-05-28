@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stephano AINA | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(15,23,42,.95);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 10%;
+gap:50px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.hero-text h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero-text h2{
+font-size:28px;
+color:#94a3b8;
+margin-bottom:20px;
+}
+
+.hero-text p{
+max-width:600px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#38bdf8;
+color:#fff;
+text-decoration:none;
+border-radius:8px;
+margin-right:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.hero-image{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:320px;
+height:320px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #38bdf8;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#38bdf8;
+}
+
+.timeline{
+max-width:900px;
+margin:auto;
+}
+
+.item{
+background:#1e293b;
+padding:25px;
+margin-bottom:20px;
+border-radius:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact form{
+max-width:600px;
+margin:auto;
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+background:#1e293b;
+color:white;
+}
+
+button{
+padding:15px 30px;
+border:none;
+background:#38bdf8;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Stephano
+</div>
+
+<ul>
+<li><a href="#home">Accueil</a></li>
+<li><a href="#about">À propos</a></li>
+<li><a href="#skills">Compétences</a></li>
+<li><a href="#experience">Parcours</a></li>
+<li><a href="#projects">Projets</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h3>Bonjour, je suis</h3>
+
+<h1>Stephano AINA</h1>
+
+<h2>
+Opérateur Analyste<br>
+Future DATA ANALYST
+</h2>
+
+<p>
+Passionnée par l’analyse de données, l’automatisation de données 
+et l’indicateur de performance des entreprises.
+J’utilise les données, les indicateurs 
+et les outils d’analyse pour accompagner la prise de décision.
+</p>
+
+<a href="#" class="btn">Télécharger CV</a>
+<a href="#contact" class="btn">Me contacter</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/profil.jpg" alt="Photo de profil">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">À propos</h2>
+
+<div class="about">
+
+<p>
+
+Titulaire d’un baccalauréat, spécialisé dans l’analyse de données et le contrôle de gestion, avec une bonne maîtrise d’Excel avancé, Power BI et des outils bureautiques.
+Je réalise des tableaux de bord et des analyses permettant d’appuyer la prise de décision et le pilotage de la performance.
+Rigoureux, organisé et autonome, je m’adapte rapidement aux environnements et outils de travail.
+Passionné par la data, je vise à transformer les données en informations utiles pour améliorer la performance des entreprises.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Compétences</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Opérateur de saisie</h3>
+<p>Saisie, contrôle de données, fiabilisation des informations et respect des delais</p>
+</div>
+
+<div class="card">
+<h3>Gestion parc auto</h3>
+<p>Gestion, archivage de document et suivi opérationnel</p>
+</div>
+
+<div class="card">
+<h3>Suivi de donnée</h3>
+<p>Facturation, consommation et mouvement de véhicules</p>
+</div>
+
+<div class="card">
+<h3>Analyse de donnée</h3>
+<p>Collecte, traitement, nettoyage, transformation, et structuration des données</p>
+</div>
+
+<div class="card">
+<h3>Résolution de problèmes</h3>
+<p>Analyse critique, esprit logique et prise de décison basée sur les données</p>
+</div>
+
+<div class="card">
+<h3>Analyse rentabilité</h3>
+<p>Identification des coûts, marges et indicateurs de performance.</p>
+</div>
+
+<div class="card">
+<h3>Reporting</h3>
+<p>Production de reporting décisionnels, analyse KPI et la performance business.</p>
+</div>
+
+<div class="card">
+<h3>PRICING</h3>
+<p>Montage, contribution aux strategie de tarification et support analytique</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2 class="section-title">Parcours</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Opérateur Analyste _ ID Rental _ Mars-24 à Mai-26</h3>
+<p>
+Contrôle des données, analyse d'informations,
+reporting et suivi d'indicateurs opérationnels.
+</p>
+</div>
+
+<div class="card">
+<h3>Formation en Analyse de donnée avec Power BI _ 2026</h3>
+<p>
+Certificat délivré par l'Orange Digital Center Madagascar
+</p>
+</div>
+
+<div class="card">
+<h3>Formation en Administration _ Début 2024</h3>
+<p>
+Institut de ManaGement des Arts et des Métiers
+</p>
+</div>
+
+<div class="card">
+<h3>Opérateur de saisie _ NUMEN MADAGASCAR _ Oct-21 à Sept-23</h3>
+<p>
+Saisie, traitement des données numériques,
+vérification de cohérence et correction d'erreurs.
+</p>
+</div>
+
+<div class="card">
+<h3>Opérateur de saisie _ AREA MALAZA _ Sep-20 à Sept-21</h3>
+<p>
+Saisie de données administratives et d'état civil
+</p>
+</div>
+
+<div class="card">
+<h3>Formation en informatique bureautique _ 2020</h3>
+<p>
+Certificat délivré par le centre de formation professionnel Tsimbina Informatique Anosibe.
+</p>
+</div>
+
+<div class="card">
+<h3>Diplôme Baccalauréat série A2 _ 2019</h3>
+<p>
+Lycée d'enseignement général Ampitatafika
+</p>
+</div>
+
+<div class="card">
+<h3>Serveur événementielle</h3>
+<p>
+Service lors d'événements : mariages, baptêmes, anniversaires et autres réceptions.
+Travail en équipe et respect des consignes des organisateurs.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projets</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Dashboard de Suivi des Ventes</h3>
+
+<p>
+<strong>Microsoft Excel</strong>
+</p>
+
+<p>
+Amélioration du suivi des performances commerciales
+et aide à la prise de décision.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Analyse Budgétaire et Contrôle des Coûts</h3>
+
+<p>
+<strong>Microsoft Excel</strong>
+</p>
+
+<p>
+Optimisation du contrôle budgétaire et amélioration
+du suivi financier.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Reporting Automatisé</h3>
+
+<p>
+<strong>Microsoft Excel</strong>
+</p>
+
+<p>
+Réduction du temps de traitement et amélioration
+de la fiabilité des rapports.
+</p>
+
+</div>
+
+<!-- ================= POWER BI ================= -->
+
+<div class="card">
+
+<h3>Dashboard RH Interactif</h3>
+
+<p>
+<strong>Microsoft Power BI</strong>
+</p>
+
+<p>
+Amélioration du suivi des ressources humaines
+grâce aux visualisations interactives.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Analyse des Performances Commerciales</h3>
+
+<p>
+<strong>Microsoft Power BI</strong>
+</p>
+
+<p>
+Aide à la prise de décision commerciale
+et amélioration des stratégies de vente.
+</p>
+
+</div>
+
+<!-- ================= ACCESS ================= -->
+
+<div class="card">
+
+<h3>Gestion de Base de Données Clients</h3>
+
+<p>
+<strong>Microsoft Access</strong>
+</p>
+
+<p>
+Centralisation des données et amélioration
+de l’organisation des informations.
+</p>
+
+</div>
+
+<!-- ================= WORD ================= -->
+
+<div class="card">
+
+<h3>Rapport d’Analyse Statistique</h3>
+
+<p>
+<strong>Microsoft Word</strong>
+</p>
+
+<p>
+Production d’un document structuré facilitant
+la communication des résultats analytiques.
+</p>
+
+</div>
+
+<!-- ================= POWERPOINT ================= -->
+
+<div class="card">
+
+<h3>Présentation sur l'innovation de transport et de la logistique</h3>
+
+<p>
+<strong>Microsoft PowerPoint</strong>
+</p>
+
+<p>
+Amélioration de la communication visuelle
+et de la présentation des données.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<form>
+
+<input type="text" placeholder="Votre nom">
+
+<input type="email" placeholder="Votre email">
+
+<textarea rows="6" placeholder="Votre message"></textarea>
+
+<button type="submit">
+Envoyer
+</button>
+
+</form>
+
+<br>
+
+<p>📍 Antananarivo - Madagascar</p>
+<p>📧 ainastephano028@gmail.com</p>
+<p> 📱 + 261 34 23 500 37</p>
+<p>☎ + 261 37 28 991 40</p>
+<p>📞 + 261 33 42 361 78</p>
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Stephano AINA
+</p>
+
+<p>
+BUSINESS INTELLIGENCE • INNOVATION TECHNOLOGIE • DEVELOPPEMENT PERSONNEL
+</p>
+
+</footer>
+
+</body>
+</html>
